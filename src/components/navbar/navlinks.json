@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_navbar_navlinks",
+  "info": {
+    "displayName": "navlinks"
+  },
+  "options": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "link": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

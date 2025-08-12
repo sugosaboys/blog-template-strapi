@@ -1,0 +1,55 @@
+{
+  "kind": "singleType",
+  "collectionName": "homepages",
+  "info": {
+    "singularName": "homepage",
+    "pluralName": "homepages",
+    "displayName": "homepage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "HeroSection": {
+      "type": "component",
+      "component": "hero.hero-section",
+      "repeatable": false
+    },
+    "TitleCategories": {
+      "type": "string"
+    },
+    "ButtonBrowseTitle": {
+      "type": "string"
+    },
+    "ButtonBrowse": {
+      "type": "boolean"
+    },
+    "categories": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::categorie.categorie"
+    },
+    "TitleBlogs": {
+      "type": "string"
+    },
+    "subTitle": {
+      "type": "string"
+    },
+    "blogs": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::blog.blog"
+    },
+    "ExploreGallery": {
+      "type": "component",
+      "component": "gallery.gallery",
+      "repeatable": false
+    },
+    "seo": {
+      "type": "component",
+      "component": "meta-seo.seo",
+      "repeatable": false
+    }
+  }
+}

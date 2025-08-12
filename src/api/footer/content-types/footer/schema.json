@@ -1,0 +1,41 @@
+{
+  "kind": "singleType",
+  "collectionName": "footers",
+  "info": {
+    "singularName": "footer",
+    "pluralName": "footers",
+    "displayName": "footer"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "about": {
+      "type": "text"
+    },
+    "ContactPhone": {
+      "type": "string"
+    },
+    "instagramLink": {
+      "type": "text"
+    },
+    "WhatsappLink": {
+      "type": "text"
+    },
+    "FacebookLink": {
+      "type": "text"
+    },
+    "FooterBottom": {
+      "type": "text"
+    },
+    "quickLinks": {
+      "type": "component",
+      "component": "navbar.navlinks",
+      "repeatable": true
+    }
+  }
+}
